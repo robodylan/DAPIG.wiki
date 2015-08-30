@@ -19,3 +19,8 @@
 `player1, 23, 43, Forward, 100  `  
 `player2, 16, 78, Backward, 50  `  
 `player3, 78, 23, Right, 25  `
+
+## Move player
+1. Send the server the request `isMoving:<key>:<(true | false)>`  
+**example**  
+`isMoving:5604049347:true`
