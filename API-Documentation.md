@@ -24,3 +24,4 @@
 1. Send the server the request `isMoving:<key>:<(true | false)>`  
 **example**  
 `isMoving:5604049347:true`
+2. This will cause your player to move or stop moving in the direction it is currently facing
