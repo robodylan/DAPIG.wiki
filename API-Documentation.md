@@ -14,11 +14,17 @@
 ## Get player data
 1. Send the server the request `getPlayers:`
 2. The server will return  a formatted list of players in the following format  
-`<username>,<x>,<y>,<(Forward | Left | Backward | Right)>, <health(0-100)>\r\n`   
+`<username>,<x>,<y>,<(Forward | Left | Backward | Right)>, <health(0-100)%>\r\n`   
 **example**  
-`player1, 23, 43, Forward, 100  `  
-`player2, 16, 78, Backward, 50  `  
-`player3, 78, 23, Right, 25  `
+`player1, 23, 43, Forward, 100`  
+`player2, 16, 78, Backward, 50`  
+`player3, 78, 23, Right, 25`
+
+## Change player's directions
+1. Send the server the request `setDirection:<key>:<(Forward | Left | Backward | Right)>`  
+**example**
+`setDirection:5604049347:Forward`
+2. This will set the direction the player is facing
 
 ## Move player
 1. Send the server the request `isMoving:<key>:<(true | false)>`  
