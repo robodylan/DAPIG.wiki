@@ -1,6 +1,8 @@
 ## Connecting to a server
 1. Connect to a server on port 74
-2. The server will return your ID in the following format `ID:<key>` ## example `ID:5604049347`
+2. The server will return your ID in the following format `ID:<key>`   
+**example**   
+`ID:5604049347`
 3. This ID will be used for now on for modifying the player
 
 ## Setting username
