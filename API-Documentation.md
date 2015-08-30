@@ -7,7 +7,7 @@
 
 ## Setting username
 1. Send the server a request in the following format `setUsername:<key>:<username>`  
-**example  
+**example**  
 `setUsername:5604049347:player2`
 
 ## Get players
