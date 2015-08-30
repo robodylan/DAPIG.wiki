@@ -8,7 +8,8 @@
 
 ## Get players
 1. Send the server the request `getPlayers:`
-2. The server will return  a formatted list of players in the following format `<username>,<x>,         <y>,direction(Forward | Left | Backward | Right)>, <health(0-100)>\r\n` 
+2. The server will return  a formatted list of players in the following format 
+`<username>,<x>,         <y>,direction(Forward | Left | Backward | Right)>, <health(0-100)>\r\n` 
 example  
 `player1, 23, 43, Forward, 100  `  
 `player2, 16, 78, Backward, 50  `  
