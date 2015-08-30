@@ -1,6 +1,18 @@
 ## Connecting to a server
 1. Connect to a server on port 74
 2. The server will return your ID in the following format `ID:<key>` example `ID:5604049347`
+3. This ID will be used for now on for modifying the player
 
 ## Setting username
-1. Send the server a request in the following format `setUsername:<key>:<username>` example `setUsername:5604049347:player1`
+1. Send the server a request in the following format `setUsername:<key>:<username>` example `setUsername:5604049347:player2`
+
+## Get players
+1. Send the server the request `getPlayers:`
+2. The server will return  a formatted list of players in the following format `<username>,<x>,<y>,direction(Forward | Left | Backward | Right)>, <health(0-100)>\r\n` 
+example 
+
+player1, 23, 43, Forward, 100
+
+player2, 16, 78, Backward, 50
+
+player3, 78, 23, Right, 25
