@@ -9,6 +9,7 @@
 1. Send the server a request in the following format `setUsername:<key>:<username>`  
 **example**  
 `setUsername:5604049347:player2`
+2. This will set the player with that ID to the username specified
 
 ## Get players
 1. Send the server the request `getPlayers:`
