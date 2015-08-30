@@ -6,7 +6,9 @@
 3. This ID will be used for now on for modifying the player
 
 ## Setting username
-1. Send the server a request in the following format `setUsername:<key>:<username>` example   `setUsername:5604049347:player2`
+1. Send the server a request in the following format `setUsername:<key>:<username>`  
+**example  
+`setUsername:5604049347:player2`
 
 ## Get players
 1. Send the server the request `getPlayers:`
