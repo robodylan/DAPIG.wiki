@@ -22,7 +22,7 @@
 
 ## Change player's directions
 1. Send the server the request `setDirection:<key>:<(Forward | Left | Backward | Right)>`  
-**example**
+**example**  
 `setDirection:5604049347:Forward`
 2. This will set the direction the player is facing
 
