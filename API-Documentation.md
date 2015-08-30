@@ -11,7 +11,7 @@
 `setUsername:5604049347:player2`
 2. This will set the player with that ID to the username specified
 
-## Get players
+## Get player data
 1. Send the server the request `getPlayers:`
 2. The server will return  a formatted list of players in the following format  
 `<username>,<x>,<y>,<(Forward | Left | Backward | Right)>, <health(0-100)>\r\n`   
