@@ -13,9 +13,6 @@ example
 
 player1, 23, 43, Forward, 100
 
-
-
 player2, 16, 78, Backward, 50
-
 
 player3, 78, 23, Right, 25
